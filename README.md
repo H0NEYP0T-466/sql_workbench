@@ -1,3 +1,5 @@
+![sql workbench project banner](docs/assets/banner.svg)
+
 # SQL_CODES
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/SQL_CODES?style=for-the-badge&color=brightgreen)
