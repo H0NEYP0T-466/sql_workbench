@@ -1,11 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
-<title id="t">SQL Workbench</title><desc id="d">Database workbench scene inspired by repository hospital database tables, with patients linked to room, doctor and treatment through shared columns; illustrative schema, not actual patient data.</desc>
-<rect width="1200" height="320" fill="#f0ece4"/><rect width="1200" height="58" fill="#263b4e"/><text x="33" y="41" font-family="Arial,sans-serif" font-weight="bold" font-size="35" fill="#fff">SQL WORKBENCH</text><text x="1165" y="39" text-anchor="end" font-family="monospace" font-size="20" fill="#b7d5de">QUERIES / SCHEMAS / PRACTICE</text>
-<g transform="translate(32 78)"><rect width="345" height="216" rx="8" fill="#263b4e"/><rect width="345" height="35" rx="8" fill="#38556a"/><text x="18" y="24" font-family="monospace" font-size="17" fill="#fff">hospital_database.sql</text><g font-family="monospace" font-size="23"><text x="18" y="77" fill="#f2cf86">SELECT</text><text x="118" y="77" fill="#fff">*</text><text x="18" y="113" fill="#f2cf86">FROM</text><text x="85" y="113" fill="#b9dece">patients;</text><text x="18" y="153" fill="#7fa8bf">-- table practice</text><text x="18" y="190" fill="#a6c9b7">CREATE · INSERT · VIEW</text></g></g>
-<g font-family="monospace" font-size="16" fill="#263b4e">
-<g transform="translate(422 80)"><rect width="228" height="212" rx="6" fill="#fff" stroke="#587587" stroke-width="2"/><path d="M0 38H228" stroke="#587587"/><rect width="228" height="38" rx="6" fill="#457c72"/><text x="15" y="25" font-size="22" font-weight="bold" fill="#fff">patients</text><text x="16" y="69">patient_id</text><text x="16" y="101">patient_name</text><text x="16" y="133">room_number</text><text x="16" y="165">doctor_id</text><text x="16" y="197">diagnosis</text><path d="M0 80H228M0 112H228M0 144H228M0 176H228" stroke="#d8e4e1"/></g>
-<g transform="translate(755 77)"><rect width="190" height="99" rx="6" fill="#fff" stroke="#587587" stroke-width="2"/><rect width="190" height="31" rx="6" fill="#698caa"/><text x="12" y="22" fill="#fff" font-size="20" font-weight="bold">room</text><text x="12" y="52">room_number</text><text x="12" y="78">availability</text></g>
-<g transform="translate(755 194)"><rect width="190" height="99" rx="6" fill="#fff" stroke="#587587" stroke-width="2"/><rect width="190" height="31" rx="6" fill="#698caa"/><text x="12" y="22" fill="#fff" font-size="20" font-weight="bold">doctor</text><text x="12" y="52">doctor_id</text><text x="12" y="78">specialization</text></g>
-<g transform="translate(977 132)"><rect width="192" height="122" rx="6" fill="#fff" stroke="#587587" stroke-width="2"/><rect width="192" height="31" rx="6" fill="#bf8056"/><text x="12" y="22" fill="#fff" font-size="20" font-weight="bold">treatment</text><text x="12" y="54">patient_id</text><text x="12" y="79">treatment_type</text><text x="12" y="103">treatment_date</text></g></g>
-<g fill="none" stroke="#457c72" stroke-width="3" stroke-dasharray="5 4"><path d="M650 205H693V129H755M650 236H716V246H755M650 149H676V65H965V184H977"/></g><g fill="#457c72"><circle cx="650" cy="205" r="5"/><circle cx="650" cy="236" r="5"/><circle cx="650" cy="149" r="5"/></g><text x="1000" y="285" font-family="Arial,sans-serif" font-size="14" fill="#263b4e">Illustrative shared fields</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">SQL Workbench</title><desc id="desc">A cinematic stack of polished database disks beneath a floating sheet of precise grid geometry, symbolizing the repository's SQL databases and queries.</desc>
+<defs>
+<radialGradient id="bg" cx=".78" cy=".47" r=".82"><stop stop-color="#405c70"/><stop offset=".64" stop-color="#223a4f"/><stop offset="1" stop-color="#142436"/></radialGradient>
+<linearGradient id="metal" x2="1" y2="0"><stop stop-color="#326b8c"/><stop offset=".17" stop-color="#91c3d5"/><stop offset=".46" stop-color="#6ea7c0"/><stop offset=".69" stop-color="#2c5e80"/><stop offset="1" stop-color="#729eb1"/></linearGradient>
+<radialGradient id="cap" cx=".33" cy=".32" r=".9"><stop stop-color="#c4edf1"/><stop offset=".5" stop-color="#75a8bc"/><stop offset="1" stop-color="#376684"/></radialGradient>
+<linearGradient id="sheet" x2=".7" y2="1"><stop stop-color="#f3e3c0"/><stop offset=".62" stop-color="#e0c49b"/><stop offset="1" stop-color="#bd9465"/></linearGradient>
+</defs>
+<rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+<g transform="translate(880 186)">
+<ellipse cy="108" rx="251" ry="28" fill="#102033" opacity=".65"/>
+<path d="M-156 5V81C-156 119 156 119 156 81V5Z" fill="url(#metal)" stroke="#87c6d7" stroke-width="2"/>
+<ellipse cy="5" rx="156" ry="42" fill="url(#cap)" stroke="#cae5e4" stroke-width="2"/>
+<path d="M-156-51V13C-156 51 156 51 156 13V-51Z" fill="url(#metal)" stroke="#a0c7d6" stroke-width="2"/>
+<ellipse cy="-51" rx="156" ry="42" fill="url(#cap)" stroke="#d9edf0" stroke-width="2"/>
+<path d="M-156-107V-43C-156-5 156-5 156-43V-107Z" fill="url(#metal)" stroke="#a0c7d6" stroke-width="2"/>
+<ellipse cy="-107" rx="156" ry="42" fill="url(#cap)" stroke="#dceff0" stroke-width="2"/>
+<g fill="#d9f9e4" opacity=".9"><circle cx="-125" cy="-45" r="5"/><circle cx="-125" cy="11" r="5"/><circle cx="-125" cy="70" r="5"/></g>
+<g transform="translate(37 -125) rotate(9)"><path d="M-38-31L124-31 166 8V96H-38Z" fill="#142436" opacity=".45" transform="translate(7 8)"/><path d="M-38-31L124-31 166 8V96H-38Z" fill="url(#sheet)" stroke="#fff0ca" stroke-width="2"/><path d="M124-31V8H166Z" fill="#fff0ca"/><path d="M-20 24H146M-20 44H146M-20 64H146M-20 84H146M29 24V84M93 24V84" stroke="#937650" fill="none" stroke-width="2"/><rect x="-20" y="24" width="166" height="20" fill="#80695a" opacity=".22"/></g>
+<path d="M-144-79Q0-42 144-79M-144-24Q0 13 144-24M-144 33Q0 70 144 33" fill="none" stroke="#def4f2" stroke-width="1.5" opacity=".36"/>
+</g>
+<text x="58" y="145" font-family="Georgia,serif" font-weight="bold" font-size="88" fill="#f0eadb">SQL</text><text x="58" y="227" font-family="Georgia,serif" font-weight="bold" font-size="83" letter-spacing="-3" fill="#f0eadb">Workbench</text><text x="65" y="270" font-family="Arial,sans-serif" font-size="23" fill="#bdd8dc">Practice databases and queries.</text>
 </svg>
