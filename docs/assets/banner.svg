@@ -1,23 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">SQL Workbench</title><desc id="desc">A cinematic stack of polished database disks beneath a floating sheet of precise grid geometry, symbolizing the repository's SQL databases and queries.</desc>
-<defs>
-<radialGradient id="bg" cx=".78" cy=".47" r=".82"><stop stop-color="#405c70"/><stop offset=".64" stop-color="#223a4f"/><stop offset="1" stop-color="#142436"/></radialGradient>
-<linearGradient id="metal" x2="1" y2="0"><stop stop-color="#326b8c"/><stop offset=".17" stop-color="#91c3d5"/><stop offset=".46" stop-color="#6ea7c0"/><stop offset=".69" stop-color="#2c5e80"/><stop offset="1" stop-color="#729eb1"/></linearGradient>
-<radialGradient id="cap" cx=".33" cy=".32" r=".9"><stop stop-color="#c4edf1"/><stop offset=".5" stop-color="#75a8bc"/><stop offset="1" stop-color="#376684"/></radialGradient>
-<linearGradient id="sheet" x2=".7" y2="1"><stop stop-color="#f3e3c0"/><stop offset=".62" stop-color="#e0c49b"/><stop offset="1" stop-color="#bd9465"/></linearGradient>
-</defs>
-<rect width="1200" height="320" rx="20" fill="url(#bg)"/>
-<g transform="translate(880 186)">
-<ellipse cy="108" rx="251" ry="28" fill="#102033" opacity=".65"/>
-<path d="M-156 5V81C-156 119 156 119 156 81V5Z" fill="url(#metal)" stroke="#87c6d7" stroke-width="2"/>
-<ellipse cy="5" rx="156" ry="42" fill="url(#cap)" stroke="#cae5e4" stroke-width="2"/>
-<path d="M-156-51V13C-156 51 156 51 156 13V-51Z" fill="url(#metal)" stroke="#a0c7d6" stroke-width="2"/>
-<ellipse cy="-51" rx="156" ry="42" fill="url(#cap)" stroke="#d9edf0" stroke-width="2"/>
-<path d="M-156-107V-43C-156-5 156-5 156-43V-107Z" fill="url(#metal)" stroke="#a0c7d6" stroke-width="2"/>
-<ellipse cy="-107" rx="156" ry="42" fill="url(#cap)" stroke="#dceff0" stroke-width="2"/>
-<g fill="#d9f9e4" opacity=".9"><circle cx="-125" cy="-45" r="5"/><circle cx="-125" cy="11" r="5"/><circle cx="-125" cy="70" r="5"/></g>
-<g transform="translate(37 -125) rotate(9)"><path d="M-38-31L124-31 166 8V96H-38Z" fill="#142436" opacity=".45" transform="translate(7 8)"/><path d="M-38-31L124-31 166 8V96H-38Z" fill="url(#sheet)" stroke="#fff0ca" stroke-width="2"/><path d="M124-31V8H166Z" fill="#fff0ca"/><path d="M-20 24H146M-20 44H146M-20 64H146M-20 84H146M29 24V84M93 24V84" stroke="#937650" fill="none" stroke-width="2"/><rect x="-20" y="24" width="166" height="20" fill="#80695a" opacity=".22"/></g>
-<path d="M-144-79Q0-42 144-79M-144-24Q0 13 144-24M-144 33Q0 70 144 33" fill="none" stroke="#def4f2" stroke-width="1.5" opacity=".36"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>SQL_CODES</title><desc>Two employees share department 3. Their department IDs join to the Sales row.</desc>
+<path fill="#182238" d="M0 0h1200v300H0z"/>
+<g font-family="monospace">
+<text x="45" y="143" font-size="84" font-weight="bold" fill="#f4fafb">SQL_CODES</text>
+<text x="50" y="209" font-size="30" fill="#7dcffc">Relational database labs</text>
+<path fill="#2a3c5c" d="M579 58h240v183H579zM919 58h240v183H919z"/>
+<path fill="#a5e7d4" d="M579 58h240v59H579zM919 58h240v59H919z"/>
+<g font-size="27" text-anchor="middle" fill="#182238" font-weight="bold">
+<text x="699" y="97">Employees</text><text x="1039" y="97">Departments</text>
 </g>
-<text x="58" y="145" font-family="Georgia,serif" font-weight="bold" font-size="88" fill="#f0eadb">SQL</text><text x="58" y="227" font-family="Georgia,serif" font-weight="bold" font-size="83" letter-spacing="-3" fill="#f0eadb">Workbench</text><text x="65" y="270" font-family="Arial,sans-serif" font-size="23" fill="#bdd8dc">Practice databases and queries.</text>
-</svg>
+<g font-size="28" fill="#fff">
+<text x="604" y="164">Ali</text><text x="604" y="218">Sara</text>
+<text x="1002" y="164">Sales</text><text x="1002" y="218">Design</text>
+<text x="943" y="218">4</text>
+<g fill="#ffce66"><text x="777" y="164">3</text><text x="777" y="218">3</text><text x="943" y="164">3</text></g></g>
+<path stroke="#ffce66" stroke-width="4" fill="none" d="M804 154h126M804 208h56v-54"/>
+</g></svg>
